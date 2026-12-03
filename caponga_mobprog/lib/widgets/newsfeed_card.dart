@@ -106,7 +106,7 @@ class NewsFeedCard extends StatelessWidget {
               children: [
                 const Icon(
                   Icons.thumb_up,
-                  color: AppColors.facebookBlue,
+                  color: AppColors.primary,
                   size: 18,
                 ),
                 SizedBox(width: 4.w),
@@ -223,7 +223,7 @@ class _ActionButtonState extends State<_ActionButton> {
 
   @override
   Widget build(BuildContext context) {
-    final color = _isPressed ? AppColors.facebookBlue : AppColors.grey;
+    final color = _isPressed ? AppColors.primary : AppColors.grey;
 
     return InkWell(
       onTap: () {

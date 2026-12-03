@@ -1,5 +1,13 @@
 HEAD
 
+# Lab act 1
+
+for the loab act 1 i input and make things functional just by the given instructions in the zip file. the biggest struggle for me is the github since i forced pushed the new file which results to deletion of my previous works.
+
+# lab act 2
+
+for this laboratory i implemented some new icons in menu bar however there is no display or input in it. one of the thing that makes the struggle doing is the adding the notifications. as all of it are all just return state it is not fetched on the homescreen/newsfeed posts.
+
 # caponga_mobprog
 
 A new Flutter project.
